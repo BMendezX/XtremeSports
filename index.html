@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Deportes Extremos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Work+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="enc">
+    <div class="enc-int">
+      <div class="marca">
+        <div class="marca-ins">
+          <img class="marca-img" src="Images/ChatGPT%20Image%209%20feb%202026,%2004_42_14%20p.m..png" alt="Deportes Extremos">
+        </div>
+        <div class="marca-txt">
+          <div class="marca-tit">Deportes Extremos</div>
+        </div>
+      </div>
+
+      <div class="busq">
+        <span class="busq-ico">&#128269;</span>
+        <input type="text" placeholder="Deporte a buscar">
+        <small id="msjBusq" class="busq-msj"></small>
+      </div>
+
+      <nav class="menu-nav">
+        <a href="#hero">Inicio</a>
+        <a href="#sports">Deportes</a>
+        <a href="#gallery">Galería</a>
+        <a href="#resources">Recursos</a>
+        <a href="#contact">Contacto</a>
+      </nav>
+
+      <button class="btn-menu">&#9776;</button>
+    </div>
+  </header>
+
+  <section id="hero" class="port">
+    <div class="port-lis">
+      <img class="port-img act" src="Images/pexels-pixabay-390051.jpg" alt="Diapositiva de deporte extremo 1">
+      <img class="port-img" src="Images/pexels-photo-16753313.webp" alt="Diapositiva de deporte extremo 2">
+      <img class="port-img" src="Images/png-transparent-rock-climbing-extreme-sport-outdoor-recreation-sport-climbing-lady-climbing-s-cloud-sport-outdoor-recreation.png" alt="Diapositiva de deporte extremo 3">
+      <img class="port-img" src="Images/627417d83d33b86f7c37028d_5%20destinos%20para%20practicar%20deportes%20extremos.webp" alt="Diapositiva de deporte extremo 4">
+    </div>
+    <div class="port-capa"></div>
+    <button class="port-fle izq">&#8592;</button>
+    <button class="port-fle der">&#8594;</button>
+    <div class="port-cont">
+      <div class="port-sub">Experiencia de Deportes Extremos</div>
+      <h1>Descubre adrenalina y aventura</h1>
+      <p>Explora el mundo de la acción y supera tus límites.</p>
+      <div class="port-btns">
+        <button class="pri">Explorar Deportes</button>
+        <button class="sec">Únete Ahora</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="sports" class="ancla"></div>
+  <section id="gallery" class="gal">
+    <div class="tit-sec">Galería</div>
+    <div class="gal-pan">
+      <div class="gal-grid">
+        <div class="gal-tar">
+          <img src="Images/pexels-pixabay-390051.jpg" alt="Deporte extremo 1">
+          <span class="tar-etq">Ver Deporte</span>
+        </div>
+        <div class="gal-tar">
+          <img src="Images/KS4WCIIFQRAEFN7SXKCUKLCZK4.avif" alt="Deporte extremo 2">
+        </div>
+        <div class="gal-tar">
+          <img src="Images/VFLHV6GXQ5AK5A27PAMF7CNYHI.avif" alt="Deporte extremo 3">
+        </div>
+        <div class="gal-tar">
+          <img src="Images/bungee-Jumping_-cerca-a-bogota.jpg" alt="Deporte extremo 4">
+        </div>
+        <div class="gal-tar">
+          <img src="Images/Parapentesangil-1024x576.jpg" alt="Deporte extremo 5">
+        </div>
+        <div class="gal-tar">
+          <img src="Images/estilo-libre-moto_654080-1382.avif" alt="Deporte extremo 6">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="resources" class="rec">
+    <div class="tit-sec">Recursos</div>
+    <div class="rec-tab">
+      <table>
+        <thead>
+          <tr>
+            <th>Deporte</th>
+            <th>Dificultad</th>
+            <th>Nivel de riesgo</th>
+            <th>Equipo</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Surf</td>
+            <td>Media</td>
+            <td>Alta</td>
+            <td>Tabla</td>
+          </tr>
+          <tr>
+            <td>BMX</td>
+            <td>Media</td>
+            <td>Media</td>
+            <td>Bicicleta</td>
+          </tr>
+          <tr>
+            <td>Escalada</td>
+            <td>Alta</td>
+            <td>Alta</td>
+            <td>Arnés y cuerda</td>
+          </tr>
+          <tr>
+            <td>Parapente</td>
+            <td>Media</td>
+            <td>Alta</td>
+            <td>Parapente y casco</td>
+          </tr>
+          <tr>
+            <td>Parkour</td>
+            <td>Media</td>
+            <td>Media</td>
+            <td>Calzado deportivo</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="contact" class="cont">
+    <div class="tit-sec">Contacto</div>
+    <form id="contactForm" class="cont-form">
+      <input type="text" id="name" placeholder="Nombre">
+      <input type="email" id="email" placeholder="Correo">
+      <textarea placeholder="Mensaje" rows="3"></textarea>
+      <button type="submit">Enviar mensaje</button>
+    </form>
+    <p id="error"></p>
+  </section>
+
+  <footer class="pie">
+    <div class="pie-izq">
+      <div class="pie-icos">
+        <span class="punto"></span>
+        <span class="punto"></span>
+        <span class="punto"></span>
+      </div>
+      <div class="pie-tag">@extremesportslife</div>
+      <div class="pie-tag">@adventurelife</div>
+      <div class="pie-tag">@mountainsportslife</div>
+    </div>
+    <div class="pie-cent">© 2026 ExtremeX</div>
+    <div class="pie-der">Instagram YouTube TikTok</div>
+  </footer>
+
+  <button id="backToTop">&#8593;</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
